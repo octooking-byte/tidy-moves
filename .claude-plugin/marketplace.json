@@ -1,0 +1,16 @@
+{
+  "name": "tidy-moves-market",
+  "owner": {
+    "name": "octooking-byte"
+  },
+  "metadata": {
+    "description": "Reorganize a project Claude works in without breaking paths."
+  },
+  "plugins": [
+    {
+      "name": "tidy-moves",
+      "source": "./",
+      "description": "Moves files and folders, rewrites the paths that pointed at them, also in Claude's hooks, skills and memory, checks for broken paths and logs what moved and why."
+    }
+  ]
+}

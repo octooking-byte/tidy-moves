@@ -1,0 +1,10 @@
+{
+  "name": "tidy-moves",
+  "version": "0.2.0",
+  "description": "Reorganize a project Claude works in without breaking it: moves files and folders, rewrites the paths that pointed at them in code, docs, configs and .gitignore and in Claude's hooks, skills and memory (there only paths that name this project), finds any old path left in Claude's setup, checks for broken paths and logs what moved and why.",
+  "author": { "name": "octooking-byte" },
+  "homepage": "https://github.com/octooking-byte/tidy-moves",
+  "repository": "https://github.com/octooking-byte/tidy-moves",
+  "license": "MIT",
+  "keywords": ["refactoring", "folders", "file-organization", "claude-code", "paths", "readme", "project-structure"]
+}

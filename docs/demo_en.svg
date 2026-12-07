@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 766" width="900" role="img" aria-label="A made-up web shop. Five messy folders, files in the wrong place. Which files are misplaced? Each gets a destination, a tier and a reason. You pick. Dry run: count and show what would change. Nothing moves yet. Apply: move, rewrite every path, check, write a log with an undo plan. What changed by itself Claude&#x27;s own setup: an old path in memory, a hook that points nowhere After. 0 broken paths.">
+<style>.s{opacity:0;animation:v 38.5s linear infinite}@keyframes v{0%{opacity:0}0.6%{opacity:1}13.69%{opacity:1}14.29%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.s{animation-timing-function:step-end}}text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-size:13px;white-space:pre}.cap{font-family:system-ui,-apple-system,'Segoe UI','Malgun Gothic',sans-serif;font-size:15px;font-weight:600}</style>
+<rect width="900" height="766" rx="10" fill="#0d1117"/><rect width="900" height="34" rx="10" fill="#161b22"/><rect y="24" width="900" height="10" fill="#161b22"/>
+<circle cx="20" cy="17" r="6" fill="#ff5f56"/><circle cx="40" cy="17" r="6" fill="#ffbd2e"/><circle cx="60" cy="17" r="6" fill="#27c93f"/>
+<text x="450" y="22" text-anchor="middle" fill="#8b949e">tidy-moves</text>
+<g class="s" style="animation-delay:0.0s">
+<text class="cap" x="22" y="62" fill="#d29922">A made-up web shop. Five messy folders, files in the wrong place.</text><text x="878" y="62" text-anchor="end" fill="#8b949e">1/7</text>
+<text x="22" y="96" fill="#e6edf3" font-weight="700">$ python tree_view.py .</text>
+<text x="22" y="115" fill="#e6edf3">market-web/   files 118 | folders 30</text>
+<text x="22" y="134" fill="#e6edf3">├─ .claude/                      1</text>
+<text x="22" y="153" fill="#e6edf3">├─ app/                         36</text>
+<text x="22" y="172" fill="#e6edf3">│  ├─ billing/                      6</text>
+<text x="22" y="191" fill="#e6edf3">│  ├─ catalog/                      6</text>
+<text x="22" y="210" fill="#e6edf3">│  ├─ orders/                       6</text>
+<text x="22" y="229" fill="#e6edf3">│  ├─ search/                       6</text>
+<text x="22" y="248" fill="#e6edf3">│  ├─ shipping/                     6</text>
+<text x="22" y="267" fill="#e6edf3">│  └─ users/                        6</text>
+<text x="22" y="286" fill="#e6edf3">├─ config/                       1</text>
+<text x="22" y="305" fill="#e6edf3">├─ notes/                        4</text>
+<text x="22" y="324" fill="#e6edf3">├─ test_pages/                  15</text>
+<text x="22" y="343" fill="#e6edf3">├─ tests/                       12</text>
+<text x="22" y="362" fill="#e6edf3">│  ├─ billing/                      2</text>
+<text x="22" y="381" fill="#e6edf3">│  ├─ catalog/                      2</text>
+<text x="22" y="400" fill="#e6edf3">│  ├─ orders/                       2</text>
+<text x="22" y="419" fill="#e6edf3">│  ├─ search/                       2</text>
+<text x="22" y="438" fill="#e6edf3">│  ├─ shipping/                     2</text>
+<text x="22" y="457" fill="#e6edf3">│  └─ users/                        2</text>
+<text x="22" y="476" fill="#e6edf3">├─ utils/                       20</text>
+<text x="22" y="495" fill="#e6edf3">├─ web/                         21</text>
+<text x="22" y="514" fill="#e6edf3">│  ├─ pages/                       15 (6 folders)</text>
+<text x="22" y="533" fill="#e6edf3">│  └─ styles/                       6</text>
+<text x="22" y="552" fill="#f85149">├─ misc/                         4   !! name says nothing</text>
+<text x="22" y="571" fill="#f85149">└─ new folder/                   3   !! name says nothing</text>
+<text x="22" y="609" fill="#e6edf3">folders with more than 40 files directly inside: 0 | folders whose name says nothing: 2</text>
+</g>
+<g class="s" style="animation-delay:5.5s">
+<text class="cap" x="22" y="62" fill="#d29922">Which files are misplaced? Each gets a destination, a tier and a reason. You pick.</text><text x="878" y="62" text-anchor="end" fill="#8b949e">2/7</text>
+<text x="22" y="96" fill="#e6edf3" font-weight="700">$ python affinity.py . --depth 2 --candidates candidates.json</text>
+<text x="22" y="115" fill="#e6edf3">[candidates] 28 files look misplaced: strong 4 | likely 0 | unsure 24</text>
+<text x="22" y="134" fill="#3fb950">  strong (4), showing 4:</text>
+<text x="22" y="153" fill="#e6edf3">  #1 misc/billing_tmp_2.py</text>
+<text x="22" y="172" fill="#e6edf3">      -&gt; app/billing/billing_tmp_2.py   +0.94   2 of the 2 files it names belong in app/billing; its words …</text>
+<text x="22" y="191" fill="#e6edf3">  #2 misc/orders_check_4.py</text>
+<text x="22" y="210" fill="#e6edf3">      -&gt; app/orders/orders_check_4.py   +0.94   2 of the 2 files it names belong in app/orders; its words m…</text>
+<text x="22" y="229" fill="#e6edf3">  #3 misc/orders_v2_1.py</text>
+<text x="22" y="248" fill="#e6edf3">      -&gt; app/orders/orders_v2_1.py   +0.94   2 of the 2 files it names belong in app/orders; its words matc…</text>
+<text x="22" y="267" fill="#e6edf3">  #4 misc/users_fix_3.py</text>
+<text x="22" y="286" fill="#e6edf3">      -&gt; app/users/users_fix_3.py   +0.94   2 of the 2 files it names belong in app/users; its words match …</text>
+<text x="22" y="305" fill="#d29922">  unsure (24), showing 15:</text>
+<text x="22" y="324" fill="#e6edf3">  #5 utils/validate.py</text>
+<text x="22" y="343" fill="#e6edf3">      -&gt; app/search/validate.py   +0.44   2 of the 2 files it names belong in app/search; its words point a…</text>
+<text x="22" y="362" fill="#e6edf3">  #6 utils/pdf.py</text>
+<text x="22" y="381" fill="#e6edf3">      -&gt; app/billing/pdf.py   +0.42   1 of the 1 files it names belong in app/billing; its words point at u…</text>
+<text x="22" y="400" fill="#e6edf3">  #7 utils/metrics.py</text>
+<text x="22" y="419" fill="#e6edf3">      -&gt; app/shipping/metrics.py   +0.41   1 of the 1 files it names belong in app/shipping; its words poin…</text>
+<text x="22" y="438" fill="#e6edf3">  #8 tests/billing/test_billing_2.py</text>
+<text x="22" y="457" fill="#e6edf3">      -&gt; app/billing/test_billing_2.py   +0.35   1 of the 2 files it names belong in app/billing; its words…</text>
+<text x="22" y="476" fill="#e6edf3">  #9 tests/billing/test_billing_1.py</text>
+<text x="22" y="495" fill="#e6edf3">      -&gt; app/billing/test_billing_1.py   +0.34   1 of the 2 files it names belong in app/billing; its words…</text>
+<text x="22" y="514" fill="#e6edf3">  #10 tests/catalog/test_catalog_1.py</text>
+<text x="22" y="533" fill="#e6edf3">      -&gt; app/catalog/test_catalog_1.py   +0.34   1 of the 2 files it names belong in app/catalog; its words…</text>
+<text x="22" y="552" fill="#e6edf3">  #11 tests/orders/test_orders_1.py</text>
+<text x="22" y="571" fill="#e6edf3">      -&gt; app/orders/test_orders_1.py   +0.34   1 of the 2 files it names belong in app/orders; its words ma…</text>
+<text x="22" y="590" fill="#e6edf3">  #12 tests/orders/test_orders_2.py</text>
+<text x="22" y="609" fill="#e6edf3">      -&gt; app/orders/test_orders_2.py   +0.34   1 of the 2 files it names belong in app/orders; its words ma…</text>
+<text x="22" y="628" fill="#e6edf3">  #13 tests/search/test_search_1.py</text>
+<text x="22" y="647" fill="#e6edf3">      -&gt; app/search/test_search_1.py   +0.34   1 of the 2 files it names belong in app/search; its words ma…</text>
+<text x="22" y="666" fill="#e6edf3">  #14 tests/search/test_search_2.py</text>
+<text x="22" y="685" fill="#e6edf3">      -&gt; app/search/test_search_2.py   +0.34   1 of the 2 files it names belong in app/search; its words ma…</text>
+<text x="22" y="704" fill="#e6edf3">  #15 tests/shipping/test_shipping_2.py</text>
+<text x="22" y="723" fill="#e6edf3">… 9 more lines</text>
+</g>
+<g class="s" style="animation-delay:11.0s">
+<text class="cap" x="22" y="62" fill="#d29922">Dry run: count and show what would change. Nothing moves yet.</text><text x="878" y="62" text-anchor="end" fill="#8b949e">3/7</text>
+<text x="22" y="96" fill="#e6edf3" font-weight="700">$ python affinity.py --to-plan candidates.json --tiers strong --out plan.json</text>
+<text x="22" y="115" fill="#8b949e">plan -&gt; plan.json | 4 moves | not in the plan: unsure 24</text>
+<text x="22" y="134" fill="#e6edf3">(added the 18 moves asked for in chat: rename utils/, notes/, new folder/; split test_pages/ by job)</text>
+<text x="22" y="153" fill="#e6edf3" font-weight="700">$ python move_paths.py plan.json</text>
+<text x="22" y="172" fill="#e6edf3">plan: 22 moves, no conflicts</text>
+<text x="22" y="191" fill="#e6edf3">path strings: 72 in 70 files | look-alikes left alone 1</text>
+<text x="22" y="210" fill="#e6edf3">      2 README.md</text>
+<text x="22" y="229" fill="#e6edf3">      line 3: Helpers live in `app/common/`. Notes: `docs/notes/note_01.md`. Test pages: `test_pages/`.</text>
+<text x="22" y="248" fill="#e6edf3">      1 .claude/settings.json</text>
+<text x="22" y="267" fill="#e6edf3">      line 8: &quot;command&quot;: &quot;python \&quot;$CLAUDE_PROJECT_DIR/app/common/env.py\&quot;&quot;</text>
+<text x="22" y="286" fill="#e6edf3">      1 app/billing/billing_cache.py</text>
+<text x="22" y="305" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/flags.py&quot;]</text>
+<text x="22" y="324" fill="#e6edf3">      1 app/billing/billing_events.py</text>
+<text x="22" y="343" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/flags.py&quot;]</text>
+<text x="22" y="362" fill="#e6edf3">      1 app/billing/billing_model.py</text>
+<text x="22" y="381" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/i18n.py&quot;]</text>
+<text x="22" y="400" fill="#e6edf3">      1 app/billing/billing_rules.py</text>
+<text x="22" y="419" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/slug.py&quot;]</text>
+<text x="22" y="438" fill="#e6edf3">      1 app/billing/billing_service.py</text>
+<text x="22" y="457" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/logger.py&quot;]</text>
+<text x="22" y="476" fill="#e6edf3">      1 app/billing/billing_views.py</text>
+<text x="22" y="495" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/fmt_date.py&quot;]</text>
+<text x="22" y="514" fill="#e6edf3">      1 app/catalog/catalog_cache.py</text>
+<text x="22" y="533" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/images.py&quot;]</text>
+<text x="22" y="552" fill="#e6edf3">      1 app/catalog/catalog_events.py</text>
+<text x="22" y="571" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/i18n.py&quot;]</text>
+<text x="22" y="590" fill="#e6edf3">      1 app/catalog/catalog_model.py</text>
+<text x="22" y="609" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/retry.py&quot;]</text>
+<text x="22" y="628" fill="#e6edf3">      1 app/catalog/catalog_rules.py</text>
+<text x="22" y="647" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/mailer.py&quot;]</text>
+<text x="22" y="666" fill="#e6edf3">      1 app/catalog/catalog_service.py</text>
+<text x="22" y="685" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/slug.py&quot;]</text>
+<text x="22" y="704" fill="#e6edf3">      1 app/catalog/catalog_views.py</text>
+<text x="22" y="723" fill="#e6edf3">… 55 more lines</text>
+</g>
+<g class="s" style="animation-delay:16.5s">
+<text class="cap" x="22" y="62" fill="#d29922">Apply: move, rewrite every path, check, write a log with an undo plan.</text><text x="878" y="62" text-anchor="end" fill="#8b949e">4/7</text>
+<text x="22" y="96" fill="#e6edf3" font-weight="700">$ python move_paths.py plan.json --apply</text>
+<text x="22" y="115" fill="#e6edf3">plan: 22 moves, no conflicts</text>
+<text x="22" y="134" fill="#e6edf3">path strings: 72 in 70 files | look-alikes left alone 1</text>
+<text x="22" y="153" fill="#e6edf3">      2 README.md</text>
+<text x="22" y="172" fill="#e6edf3">      line 3: Helpers live in `app/common/`. Notes: `docs/notes/note_01.md`. Test pages: `test_pages/`.</text>
+<text x="22" y="191" fill="#e6edf3">      1 .claude/settings.json</text>
+<text x="22" y="210" fill="#e6edf3">      line 8: &quot;command&quot;: &quot;python \&quot;$CLAUDE_PROJECT_DIR/app/common/env.py\&quot;&quot;</text>
+<text x="22" y="229" fill="#e6edf3">      1 app/billing/billing_cache.py</text>
+<text x="22" y="248" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/flags.py&quot;]</text>
+<text x="22" y="267" fill="#e6edf3">      1 app/billing/billing_events.py</text>
+<text x="22" y="286" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/flags.py&quot;]</text>
+<text x="22" y="305" fill="#e6edf3">      1 app/billing/billing_model.py</text>
+<text x="22" y="324" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/i18n.py&quot;]</text>
+<text x="22" y="343" fill="#e6edf3">      1 app/billing/billing_rules.py</text>
+<text x="22" y="362" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/slug.py&quot;]</text>
+<text x="22" y="381" fill="#e6edf3">      1 app/billing/billing_service.py</text>
+<text x="22" y="400" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/logger.py&quot;]</text>
+<text x="22" y="419" fill="#e6edf3">      1 app/billing/billing_views.py</text>
+<text x="22" y="438" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/fmt_date.py&quot;]</text>
+<text x="22" y="457" fill="#e6edf3">      1 app/catalog/catalog_cache.py</text>
+<text x="22" y="476" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/images.py&quot;]</text>
+<text x="22" y="495" fill="#e6edf3">      1 app/catalog/catalog_events.py</text>
+<text x="22" y="514" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/i18n.py&quot;]</text>
+<text x="22" y="533" fill="#e6edf3">      1 app/catalog/catalog_model.py</text>
+<text x="22" y="552" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/retry.py&quot;]</text>
+<text x="22" y="571" fill="#e6edf3">      1 app/catalog/catalog_rules.py</text>
+<text x="22" y="590" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/mailer.py&quot;]</text>
+<text x="22" y="609" fill="#e6edf3">      1 app/catalog/catalog_service.py</text>
+<text x="22" y="628" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/slug.py&quot;]</text>
+<text x="22" y="647" fill="#e6edf3">      1 app/catalog/catalog_views.py</text>
+<text x="22" y="666" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/fmt_date.py&quot;]</text>
+<text x="22" y="685" fill="#e6edf3">      1 app/orders/orders_cache.py</text>
+<text x="22" y="704" fill="#e6edf3">      line 2: HELPERS = [&quot;app/common/mailer.py&quot;]</text>
+<text x="22" y="723" fill="#e6edf3">… 55 more lines</text>
+</g>
+<g class="s" style="animation-delay:22.0s">
+<text class="cap" x="22" y="62" fill="#d29922">What changed by itself</text><text x="878" y="62" text-anchor="end" fill="#8b949e">5/7</text>
+<text x="22" y="96" fill="#e6edf3">README.md</text>
+<text x="22" y="115" fill="#f85149">- Helpers live in `utils/`. Notes: `notes/note_01.md`. Test pages: `test_pages/`.</text>
+<text x="22" y="134" fill="#3fb950">+ Helpers live in `app/common/`. Notes: `docs/notes/note_01.md`. Test pages: `test_pages/`.</text>
+<text x="22" y="153" fill="#e6edf3">.claude/settings.json</text>
+<text x="22" y="172" fill="#f85149">- &quot;command&quot;: &quot;python \&quot;$CLAUDE_PROJECT_DIR/utils/env.py\&quot;&quot;</text>
+<text x="22" y="191" fill="#3fb950">+ &quot;command&quot;: &quot;python \&quot;$CLAUDE_PROJECT_DIR/app/common/env.py\&quot;&quot;</text>
+<text x="22" y="210" fill="#e6edf3">app/billing/billing_cache.py</text>
+<text x="22" y="229" fill="#f85149">- HELPERS = [&quot;utils/flags.py&quot;]</text>
+<text x="22" y="248" fill="#3fb950">+ HELPERS = [&quot;app/common/flags.py&quot;]</text>
+<text x="22" y="267" fill="#e6edf3">app/billing/billing_events.py</text>
+<text x="22" y="286" fill="#f85149">- HELPERS = [&quot;utils/flags.py&quot;]</text>
+<text x="22" y="305" fill="#3fb950">+ HELPERS = [&quot;app/common/flags.py&quot;]</text>
+<text x="22" y="324" fill="#e6edf3">app/billing/billing_model.py</text>
+<text x="22" y="343" fill="#f85149">- HELPERS = [&quot;utils/i18n.py&quot;]</text>
+<text x="22" y="362" fill="#3fb950">+ HELPERS = [&quot;app/common/i18n.py&quot;]</text>
+<text x="22" y="381" fill="#e6edf3">app/billing/billing_rules.py</text>
+<text x="22" y="400" fill="#f85149">- HELPERS = [&quot;utils/slug.py&quot;]</text>
+<text x="22" y="419" fill="#3fb950">+ HELPERS = [&quot;app/common/slug.py&quot;]</text>
+<text x="22" y="438" fill="#e6edf3">app/billing/billing_service.py</text>
+<text x="22" y="457" fill="#f85149">- HELPERS = [&quot;utils/logger.py&quot;]</text>
+<text x="22" y="476" fill="#3fb950">+ HELPERS = [&quot;app/common/logger.py&quot;]</text>
+<text x="22" y="495" fill="#e6edf3">app/billing/billing_views.py</text>
+<text x="22" y="514" fill="#f85149">- HELPERS = [&quot;utils/fmt_date.py&quot;]</text>
+<text x="22" y="533" fill="#3fb950">+ HELPERS = [&quot;app/common/fmt_date.py&quot;]</text>
+<text x="22" y="552" fill="#e6edf3">app/catalog/catalog_cache.py</text>
+<text x="22" y="571" fill="#f85149">- HELPERS = [&quot;utils/images.py&quot;]</text>
+<text x="22" y="590" fill="#3fb950">+ HELPERS = [&quot;app/common/images.py&quot;]</text>
+<text x="22" y="609" fill="#e6edf3">app/catalog/catalog_events.py</text>
+<text x="22" y="628" fill="#f85149">- HELPERS = [&quot;utils/i18n.py&quot;]</text>
+<text x="22" y="647" fill="#3fb950">+ HELPERS = [&quot;app/common/i18n.py&quot;]</text>
+<text x="22" y="666" fill="#e6edf3">app/catalog/catalog_model.py</text>
+<text x="22" y="685" fill="#f85149">- HELPERS = [&quot;utils/retry.py&quot;]</text>
+<text x="22" y="704" fill="#3fb950">+ HELPERS = [&quot;app/common/retry.py&quot;]</text>
+<text x="22" y="723" fill="#e6edf3">… 165 more lines</text>
+</g>
+<g class="s" style="animation-delay:27.5s">
+<text class="cap" x="22" y="62" fill="#d29922">Claude&#x27;s own setup: an old path in memory, a hook that points nowhere</text><text x="878" y="62" text-anchor="end" fill="#8b949e">6/7</text>
+<text x="22" y="96" fill="#e6edf3" font-weight="700">$ python find_traces.py . plan.json</text>
+<text x="22" y="115" fill="#f85149">[broken hook] a command points at a script that is not there: 1 (these fail silently, fix first)</text>
+<text x="22" y="134" fill="#f85149">   [hooks, settings] ~/.claude/settings.json: market-web/scripts/lint_all.py</text>
+<text x="22" y="153" fill="#e6edf3">[old path] still holds an old path from the plan: 1</text>
+<text x="22" y="172" fill="#e6edf3">   [memory] ~/.claude/projects/market-web/memory/notes.md: utils  -&gt;  app/common</text>
+<text x="22" y="191" fill="#8b949e">Check by hand (this tool cannot see them): published pages, shortcuts (.lnk), sync apps, and old paths in t…</text>
+</g>
+<g class="s last" style="animation-delay:33.0s">
+<text class="cap" x="22" y="62" fill="#d29922">After. 0 broken paths.</text><text x="878" y="62" text-anchor="end" fill="#8b949e">7/7</text>
+<text x="22" y="96" fill="#e6edf3" font-weight="700">$ python tree_view.py .</text>
+<text x="22" y="115" fill="#e6edf3">market-web/   files 122 | folders 37</text>
+<text x="22" y="134" fill="#e6edf3">├─ .claude/                      1</text>
+<text x="22" y="153" fill="#e6edf3">├─ app/                         60</text>
+<text x="22" y="172" fill="#e6edf3">│  ├─ billing/                      7</text>
+<text x="22" y="191" fill="#e6edf3">│  ├─ catalog/                      6</text>
+<text x="22" y="210" fill="#e6edf3">│  ├─ common/                      20</text>
+<text x="22" y="229" fill="#e6edf3">│  ├─ orders/                       8</text>
+<text x="22" y="248" fill="#e6edf3">│  ├─ search/                       6</text>
+<text x="22" y="267" fill="#e6edf3">│  ├─ shipping/                     6</text>
+<text x="22" y="286" fill="#e6edf3">│  └─ users/                        7</text>
+<text x="22" y="305" fill="#e6edf3">├─ config/                       1</text>
+<text x="22" y="324" fill="#e6edf3">├─ docs/                         8</text>
+<text x="22" y="343" fill="#e6edf3">│  ├─ moves/                        4</text>
+<text x="22" y="362" fill="#e6edf3">│  └─ notes/                        4</text>
+<text x="22" y="381" fill="#e6edf3">├─ test_pages/                  15</text>
+<text x="22" y="400" fill="#e6edf3">│  ├─ archive/                      1</text>
+<text x="22" y="419" fill="#e6edf3">│  ├─ drafts/                       8</text>
+<text x="22" y="438" fill="#e6edf3">│  ├─ flows/                        1</text>
+<text x="22" y="457" fill="#e6edf3">│  ├─ mail/                         1</text>
+<text x="22" y="476" fill="#e6edf3">│  └─ screens/                      4</text>
+<text x="22" y="495" fill="#e6edf3">├─ tests/                       12</text>
+<text x="22" y="514" fill="#e6edf3">│  ├─ billing/                      2</text>
+<text x="22" y="533" fill="#e6edf3">│  ├─ catalog/                      2</text>
+<text x="22" y="552" fill="#e6edf3">│  ├─ orders/                       2</text>
+<text x="22" y="571" fill="#e6edf3">│  ├─ search/                       2</text>
+<text x="22" y="590" fill="#e6edf3">│  ├─ shipping/                     2</text>
+<text x="22" y="609" fill="#e6edf3">│  └─ users/                        2</text>
+<text x="22" y="628" fill="#e6edf3">├─ web/                         24</text>
+<text x="22" y="647" fill="#e6edf3">│  ├─ components/                   3</text>
+<text x="22" y="666" fill="#e6edf3">│  ├─ pages/                       15 (6 folders)</text>
+<text x="22" y="685" fill="#e6edf3">│  └─ styles/                       6</text>
+<text x="22" y="704" fill="#e6edf3">└─ misc/                         0   empty, name says nothing</text>
+<text x="22" y="723" fill="#e6edf3">folders with more than 40 files directly inside: 0 | folders whose name says nothing: 1</text>
+</g>
+</svg>
